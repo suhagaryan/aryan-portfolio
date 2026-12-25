@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1eee7">
+  <title>Aryan Suhag — Cybersecurity &amp; AI</title>
+  <meta name="author" content="Aryan Suhag">
+  <meta name="description" content="Aryan Suhag’s cybersecurity portfolio. Explore hands-on projects and articles about web applications, API permissions and AI agents. Based in Gurugram, India.">
+  <meta property="og:title" content="Aryan Suhag — Cybersecurity &amp; AI">
+  <meta property="og:description" content="Working on web, API and AI security in Gurugram, India. Try my security projects and read my field notes.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff" href="./assets/regular.woff" crossorigin>
+  <link rel="preload" as="font" type="font/woff" href="./assets/mono.woff" crossorigin>
+  <link rel="stylesheet" href="./assets/main.css">
+  <script src="./assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip introduction</a>
+  <header>
+    <a class="logo" href="#intro" aria-label="Aryan Suhag, home">AS.</a>
+    <div class="head-links mono">
+      <span class="location">Gurugram, India</span>
+      <a href="#contact" class="link">Let’s talk</a>
+      <button class="menu-button" type="button" aria-label="Open section index" aria-haspopup="dialog" aria-controls="index" hidden><span></span><span></span></button>
+    </div>
+  </header>
+  <dialog id="index" aria-label="Section index">
+    <div class="dialog-head"><span class="mono">Portfolio index</span><button class="close" type="button" aria-label="Close section index"></button></div>
+    <nav aria-label="Sections">
+      <a href="#intro"><span>01</span>Introduction</a>
+      <a href="#about"><span>02</span>About me</a>
+      <a href="#projects"><span>03</span>Projects</a>
+      <a href="#experience"><span>04</span>Experience</a>
+      <a href="#writing"><span>05</span>Writing</a>
+      <a href="#tools"><span>06</span>Tools</a>
+      <a href="#contact"><span>07</span>Contact</a>
+    </nav>
+  </dialog>
+  <main>
+    <section id="intro" aria-labelledby="name">
+      <div class="intro-line mono"><span>01 — Intro</span><span>Web security / API testing / AI security</span></div>
+      <div class="universe" aria-hidden="true">
+        <svg viewBox="-500 -400 1000 800" fill="none" class="orbits">
+          <g transform="rotate(-23)">
+            <g class="rings">
+              <ellipse rx="433" ry="287"/><ellipse rx="351" ry="229"/><ellipse rx="265" ry="171"/>
+            </g>
+            <g id="satellites">
+              <circle id="moon-a" r="7.5" cx="-296" cy="-209" fill="currentColor"/>
+              <circle id="moon-b" r="5" cx="260" cy="156" fill="currentColor"/>
+              <circle id="moon-c" r="10" cx="107" cy="-156" class="hollow"/>
+            </g>
+          </g>
+          <g id="globe"><circle r="115" class="edge"/><path id="mesh" d="M-115 0H115 M0-115V115"/></g>
+        </svg>
+      </div>
+      <h1 id="name" aria-label="Aryan Suhag">
+        <span class="line first">Aryan</span>
+        <span class="line last">Suhag<svg class="asterisk" aria-hidden="true" viewBox="-26 -26 52 52"><ellipse ry="25" rx="3.9"/><ellipse ry="25" rx="3.9" transform="rotate(45)"/><ellipse ry="25" rx="3.9" transform="rotate(90)"/><ellipse ry="25" rx="3.9" transform="rotate(135)"/></svg></span>
+      </h1>
+      <p class="lead">I build AI agents.<br>Then I try to break them.</p>
+      <nav class="stats" aria-label="Portfolio highlights">
+        <a href="#projects"><span>03</span><span class="mono">Projects</span></a>
+        <a href="#writing"><span>06</span><span class="mono">Articles</span></a>
+        <a href="#tools"><span>16</span><span class="mono">Tools</span></a>
+      </nav>
+      <a href="#about" class="explore mono"><span class="scroll-line" aria-hidden="true"></span>Scroll to explore</a>
+    </section>
+
+    <section id="about" class="chapter" aria-labelledby="about-title">
+      <h2 class="label mono" id="about-title">02 — About me</h2>
+      <div class="story">
+        <p data-reveal>I started out working with data, then learned to automate tasks. Now I test what happens when the software doing those tasks gets the wrong instructions.</p>
+        <p data-reveal>At AxVeil, I support the red team with Python tools, data analysis and testing for AI applications.</p>
+        <p data-reveal><em>What should an agent be allowed to do on your behalf?</em></p>
+      </div>
+    </section>
+
+    <section id="projects" class="chapter" aria-labelledby="projects-title">
+      <div class="section-top">
+        <h2 class="label mono" id="projects-title">03 — Selected projects</h2>
+        <span class="mono">Interactive demos</span>
+      </div>
+      <div class="project-list">
+        <a href="https://suhagaryan.github.io/cybersecurity-blog/projects/#headers" data-reveal>
+          <span class="mono">Web</span><h3>Security Header<br>Checker</h3>
+          <p>Review four browser protections in a sample HTTP response and see what changes when you remove a header.</p>
+          <span class="try mono">Try demo</span>
+        </a>
+        <a href="https://suhagaryan.github.io/cybersecurity-blog/projects/#logs" data-reveal>
+          <span class="mono">API</span><h3>JSON Log<br>Redactor</h3>
+          <p>Hide tokens, cookies and email addresses in sample logs while keeping request IDs and status codes readable.</p>
+          <span class="try mono">Try demo</span>
+        </a>
+        <a href="https://suhagaryan.github.io/cybersecurity-blog/projects/#agent" data-reveal>
+          <span class="mono">AI</span><h3>AI Agent<br>Safety Lab</h3>
+          <p>Give a simulated agent a page to summarise. Change its permissions to see whether a hidden request can trigger an email.</p>
+          <span class="try mono">Try demo</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="chapter" id="experience" aria-labelledby="exp-title">
+      <h2 class="label mono" id="exp-title">04 — Experience</h2>
+      <div class="split">
+        <div data-reveal>
+          <p class="eyebrow mono">Currently at AxVeil LLP</p>
+          <h3 class="display">Red team<br><em>support.</em></h3>
+        </div>
+        <div class="roles" data-reveal>
+          <p class="medium">I build tools that help the red team test how applications handle data and permissions.</p>
+          <p class="body-copy">My path into security started with telecom data and industrial automation. These days, I’m especially interested in the decisions an API makes after someone signs in.</p>
+          <div class="history">
+            <details>
+              <summary><span class="mono">Now</span><span>AxVeil LLP</span></summary>
+              <p>Automation, data analysis and AI application testing for the red team.</p>
+            </details>
+            <details>
+              <summary><span class="mono">2025</span><span>AtMa Autotech</span></summary>
+              <p>As a programming trainee, I worked with LabVIEW instruments, collected sensor data and debugged automation routines from June to December.</p>
+            </details>
+            <details>
+              <summary><span class="mono">2024</span><span>ATC Telecom Infrastructure</span></summary>
+              <p>During my data science internship in June and July, I cleaned data in Python, built KPI dashboards and prepared statistical reports.</p>
+            </details>
+            <details>
+              <summary><span class="mono">Study</span><span>The NorthCap University</span></summary>
+              <p>B.Tech in Computer Science and Engineering, specialising in Data Science, in Gurugram, India.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter dark" id="writing" aria-labelledby="writing-title">
+      <div class="section-top">
+        <h2 class="label mono" id="writing-title">05 — Writing</h2>
+        <a class="link mono" href="https://suhagaryan.github.io/cybersecurity-blog/">Visit the blog</a>
+      </div>
+      <h3 class="display" data-reveal>Security <em>notes.</em></h3>
+      <div class="articles">
+        <a data-reveal href="https://suhagaryan.github.io/cybersecurity-blog/what-logout-should-really-do/"><span class="mono">Web security</span><span>What should happen when you log out?</span><span class="mono">2 min</span></a>
+        <a data-reveal href="https://suhagaryan.github.io/cybersecurity-blog/api-object-permissions/"><span class="mono">API security</span><span>Who can read this invoice? A guide to API permissions</span><span class="mono">2 min</span></a>
+        <a data-reveal href="https://suhagaryan.github.io/cybersecurity-blog/rag-document-access/"><span class="mono">AI security</span><span>Can your AI assistant keep a document private?</span><span class="mono">2 min</span></a>
+        <a data-reveal href="https://suhagaryan.github.io/cybersecurity-blog/logging-without-secrets/"><span class="mono">API security</span><span>Useful security logs without the secrets</span><span class="mono">2 min</span></a>
+        <a data-reveal href="https://suhagaryan.github.io/cybersecurity-blog/cors-and-the-browser/"><span class="mono">Web security</span><span>What a CORS error actually means</span><span class="mono">2 min</span></a>
+        <a data-reveal href="https://suhagaryan.github.io/cybersecurity-blog/an-ai-agent-cannot-tell-your-words-from-a-web-page/"><span class="mono">AI security</span><span>An AI agent can’t reliably tell your words from a web page’s</span><span class="mono">3 min</span></a>
+      </div>
+    </section>
+
+    <section class="chapter" id="tools" aria-labelledby="tools-title">
+      <h2 class="label mono" id="tools-title">06 — Tools &amp; languages</h2>
+      <dl class="tool-list">
+        <div data-reveal><dt class="mono">Web &amp; API testing</dt><dd>Burp Suite, Postman, OWASP ZAP, Swagger UI</dd></div>
+        <div data-reveal><dt class="mono">Network analysis</dt><dd>Wireshark, Nmap, tcpdump</dd></div>
+        <div data-reveal><dt class="mono">Programming</dt><dd>Python, Java, JavaScript, Bash, SQL</dd></div>
+        <div data-reveal><dt class="mono">Lab setup</dt><dd>Kali Linux, Docker, VMware Fusion, Git</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer class="chapter dark" id="contact" aria-labelledby="contact-title">
+    <div class="section-top"><h2 id="contact-title" class="label mono">07 — Contact</h2><a class="link mono" href="#intro">Back to top</a></div>
+    <p class="display" data-reveal>Let’s <em>talk.</em></p>
+    <div class="contact-lines">
+      <a href="mailto:aryansuhag04@gmail.com"><span class="mono">Email</span><span>aryansuhag04@gmail.com</span></a>
+      <a href="tel:+919599965777"><span class="mono">Phone</span><span>+91 9599965777</span></a>
+    </div>
+    <div class="bottom mono"><span>© Aryan Suhag 2026</span>
+      <nav aria-label="Social and writing"><a href="https://www.linkedin.com/in/aryan-suhag-6ab528310">LinkedIn</a><a href="https://github.com/suhagaryan">GitHub</a><a href="https://suhagaryan.github.io/cybersecurity-blog/">Blog</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
