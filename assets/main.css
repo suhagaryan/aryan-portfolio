@@ -76,6 +76,12 @@ em{font-family:var(--serif);font-weight:400;letter-spacing:-.075em}
 .project-list p,.body-copy,.history p{font-size:clamp(1rem,1.24vw,1.24rem);color:var(--soft);line-height:1.55;letter-spacing:-.014em}
 .project-list p{max-width:32ch}
 .project-list a:hover h3,.articles a:hover span:nth-child(2){transform:translateX(.55rem)}
+.more-projects{margin-top:clamp(5rem,8vw,9rem)}
+.project-list.compact{margin-top:clamp(1.5rem,2.5vw,3rem)}
+.project-list.compact a{padding:clamp(1.4rem,2vw,2.4rem) 0}
+.compact h4{margin:0;font-weight:400;font-size:clamp(1.7rem,2.7vw,3.9rem);line-height:1.05;letter-spacing:-.045em;transition:transform .4s var(--ease)}
+.project-list.compact p{max-width:44ch}
+.project-list a:hover h4{transform:translateX(.55rem)}
 .project-list .try{padding-bottom:.2rem;border-bottom:1px solid;white-space:nowrap}
 #experience{background:#dfdcd4}
 .split{display:grid;grid-template-columns:50% 1fr;gap:3vw;margin-top:clamp(4rem,9vw,10rem)}
@@ -162,6 +168,8 @@ body:has(dialog[open]){overflow:hidden}
  .project-list a{grid-template-columns:1fr auto;gap:1.25rem}
  .project-list a>.mono:first-child{grid-area:1/1}
  .project-list h3{grid-area:2/1/3/3;font-size:clamp(2.7rem,8.75vw,4.2rem)}
+ .compact h4{grid-area:2/1/3/3;font-size:clamp(2rem,7vw,3rem)}
+ .project-list.compact a{gap:.8rem}
  .project-list .try{grid-area:1/2}
  .project-list p{grid-area:3/1/4/3;max-width:45ch}
  .split{grid-template-columns:1fr;gap:3.4rem}
